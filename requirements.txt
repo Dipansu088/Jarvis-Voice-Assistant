@@ -1,0 +1,8 @@
+SpeechRecognition==3.10.4
+PyAudio==0.2.14
+pyttsx3==2.90
+requests==2.32.3
+python-dotenv==1.0.1
+pyautogui==0.9.54
+pywhatkit==5.4
+wikipedia-api==0.7.1

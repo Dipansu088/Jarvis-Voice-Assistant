@@ -1,0 +1,22 @@
+music={
+    "believer" : "https://youtu.be/W0DM5lcj6mw?si=0MaeTNNzKMFXXWEy",
+    "gehra hua" : "https://youtu.be/GX9x62kFsVU?si=svD2oHHzpoBPTomE",
+    "sitaare":"https://youtu.be/d07qyu6F2qY?si=ofc6YZXONcuqM2ht",
+    "dhun":"https://youtu.be/xH4daEJvaZY?si=jFIgZIGf4dhYZfde",
+    "get on the floor": "https://youtu.be/70XspGKI8kQ?si=7D9s6bRgOcAxiMno",
+    "saiyaara":"https://youtu.be/BSJa1UytM8w?si=HtDkAM5RHSTRKbva",
+    "chand mera dil":"https://youtu.be/343IJsEHdPU?si=Gr7IxVfsChSXCY9w",
+    "ishq bulaava":"https://youtu.be/oF1XgF51sQY?si=Q39_6axjHtI80WJN",
+    "desi boyz":"https://youtu.be/Ug1kJGo3S98?si=mgoOqB3Zvvj9B1cv",
+    "tu hi hai aashiqui": "https://youtu.be/GAmTdQGSFEs?si=vggY6exRhuYd4e-s",
+    "aitbaar":"https://youtu.be/4TGahwn8NEM?si=cYm6BG8n68d9CgoD",
+    "bairan":"https://youtu.be/gQFcVOU1GGU?si=wHZ9NPoRFGzmo4v5",
+    "bairaan":"https://youtu.be/A9a5MKsIsXA?si=O_NJIBaHn0zXRBgz",
+    "sheesha": "https://youtu.be/d6k7D292ShI?si=rAxI2Wneci2sYy6n",
+    "chaandni": "https://youtu.be/neNY2EmdAms?si=ipX_hSITdvqInifZ",
+    "andaaz e karam": "https://youtu.be/B2xCioFEeCQ?si=mO2PRAwHozGiIt8j",
+    "jhol": "https://youtu.be/Imri8BBwkfg?si=9xrWgx1WgzKN2cgC",
+    "arz kiya hai":"https://youtu.be/JZKsTEX8NJI?si=K1lC6Z2h6oT7m3u0",
+    "mann mera": "https://youtu.be/Cl0nYZTId6w?si=kuORWv_CD0hEiHZ6",
+    "waqt ki baatein": "https://youtu.be/D_qjmHvD8m8?si=ZD98rN9oaif-n-HC"
+}
