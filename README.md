@@ -1,4 +1,4 @@
-# 🎙️ Jarvis — Python Voice Assistant
+# 🎙️ Jarvis — Python Desktop Voice Assistant
 
 A desktop voice assistant built in Python that listens for a wake word ("Jarvis"), understands spoken commands, and responds with natural voice output. Inspired by Iron Man's AI, built for real-world desktop productivity.
 
