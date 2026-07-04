@@ -52,7 +52,7 @@ jarvis/
 
 1. **Clone the repo**
    ```bash
-   git clone https://github.com/<Dipansu088>/jarvis.git
+   git clone https://github.com/Dipansu088/jarvis.git
    cd jarvis
    ```
 
