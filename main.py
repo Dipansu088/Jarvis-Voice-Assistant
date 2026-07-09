@@ -99,7 +99,7 @@ def processCommand(c):
     elif "date" in c.lower():
         today=datetime.datetime.now().strftime("%d %B %Y")
         speak(f"Today is {today}")
-        
+
     elif any(phrase in c.lower() for phrase in ["who made you","who created you","who built you"]):
         speak(f"I was created by Deepansu Pattnayak.")
     
@@ -134,6 +134,10 @@ def processCommand(c):
     elif "stop" in c.lower() or "exit" in c.lower():
         speak(f"Good bye")
         exit()
+        
+    else:
+        error="Command not recognized... Speak clearly."
+        speak(f"error")
     
 
 if __name__ == "__main__":

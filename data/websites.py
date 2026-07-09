@@ -6,5 +6,6 @@ website_Links = {
     "instagram": "https://instagram.com",
     "chat gpt": "https://chatgpt.com",
     "gemini": "https://gemini.google.com",
-    "claude": "https://claude.ai"
+    "claude": "https://claude.ai",
+    "github": "https://github.com"
 }

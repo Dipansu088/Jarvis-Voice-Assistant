@@ -52,8 +52,8 @@ jarvis/
 
 1. **Clone the repo**
    ```bash
-   git clone https://github.com/Dipansu088/jarvis.git
-   cd jarvis
+   git clone https://github.com/Dipansu088/Jarvis-Voice-Assistant.git
+   cd Jarvis-Voice-Assistant
    ```
 
 2. **Create a virtual environment** (recommended)
