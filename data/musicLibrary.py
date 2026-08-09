@@ -32,5 +32,9 @@ music={
     "hale dil":"https://youtu.be/ZuMLl7BI6D4?si=LAiNBQXHtiSHkgaF",
     "bas ek dhadak":"https://youtu.be/R60J0igakFU?si=Zu3RBfZ5S2ZRwP-9",
     "kabhi jo baadal barse":"https://youtu.be/BVDqS_UxWz0?si=j3ERykmM6PM2HZjJ",
-    "sahiba":"https://youtu.be/n2dVFdqMYGA?si=EuXE2WFeMLuhDJ-o"
+    "sahiba":"https://youtu.be/n2dVFdqMYGA?si=EuXE2WFeMLuhDJ-o",
+    "dooron dooron":"https://youtu.be/9T-Zbxg9X_4?si=_OirZ9XzMMGawi7z",
+    "teri jhuki nazar":"https://youtu.be/rX7bTsj1fOM?si=xq8nc9kt50PM0vmx",
+    "mehboob by mitraz": "https://youtu.be/FvXel_8sSTc?si=-frDPwyZAaw-aSlI",
+    "mere mehboob":"https://youtu.be/R5FLacV-O8Y?si=I4yN-ygJErDE9fQr"
 }

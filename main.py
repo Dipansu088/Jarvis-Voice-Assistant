@@ -136,8 +136,8 @@ def processCommand(c):
         exit()
         
     else:
-        error="Command not recognized... Speak clearly."
-        speak(f"error")
+        error="command not recognized, speak clear and loud"
+        speak(f"{error}")
     
 
 if __name__ == "__main__":
