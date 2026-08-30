@@ -142,8 +142,6 @@ def processCommand(c):
 
 if __name__ == "__main__":
     speak("Initializing Jarvis....")
-    # speak("Test 1")
-    # speak("test 2")
     while True:
 
         print("Recognizing....")
